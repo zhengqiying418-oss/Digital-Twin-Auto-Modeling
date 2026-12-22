@@ -1,0 +1,319 @@
+{
+    "node_cc2cefa6-5baa-4e7d-835d-6e4c2d296e4a": {
+        "id": "node_cc2cefa6-5baa-4e7d-835d-6e4c2d296e4a",
+        "module": "startEvent",
+        "name": "",
+        "currency": "",
+        "targetRef": [
+            "node_3db4d4a2-8a88-499e-a1fc-14c60a00f3db"
+        ],
+        "sourceRef": "",
+        "gatewayDirection": ""
+    },
+    "node_62374f0d-327e-4798-b4fb-f9a67f8ef7ae": {
+        "id": "node_62374f0d-327e-4798-b4fb-f9a67f8ef7ae",
+        "module": "endEvent",
+        "name": "",
+        "currency": "",
+        "targetRef": [],
+        "sourceRef": "node_ed6d2a94-7a4e-4a47-8280-4ed0057a048f",
+        "gatewayDirection": ""
+    },
+    "node_69ece1d6-6ac8-450a-9cf2-e22be8303f50": {
+        "id": "node_69ece1d6-6ac8-450a-9cf2-e22be8303f50",
+        "module": "task",
+        "name": "Analyze Request for Quotation",
+        "currency": "",
+        "targetRef": [
+            "node_fb74c526-43c5-491b-834a-eaf404c7eaf6"
+        ],
+        "sourceRef": [
+            "node_d9c80b55-a333-40cf-8480-161d9b3d29ec",
+            "node_68540bd8-cc71-445d-83a2-61989efdb8c3"
+        ],
+        "gatewayDirection": ""
+    },
+    "node_636bed88-d50d-434e-8f6f-d19ac27de713": {
+        "id": "node_636bed88-d50d-434e-8f6f-d19ac27de713",
+        "module": "task",
+        "name": "Analyze Quotation Comparison Map",
+        "currency": "",
+        "targetRef": [
+            "node_cbf4efe8-4f5a-4478-9c78-011ea290accc"
+        ],
+        "sourceRef": "node_d7f9f0f3-9dd5-4652-aa5a-bdd626f337d2",
+        "gatewayDirection": ""
+    },
+    "node_42899c44-0743-4825-bee7-22416790709e": {
+        "id": "node_42899c44-0743-4825-bee7-22416790709e",
+        "module": "task",
+        "name": "Authorize Suppliers Invoice payment",
+        "currency": "",
+        "targetRef": [
+            "node_ed6d2a94-7a4e-4a47-8280-4ed0057a048f"
+        ],
+        "sourceRef": [
+            "node_4cfa5de0-06b9-4d49-a960-a4daac6a4e8d",
+            "node_48ae758f-55ec-4089-8723-081d4e505eec"
+        ],
+        "gatewayDirection": ""
+    },
+    "node_68540bd8-cc71-445d-83a2-61989efdb8c3": {
+        "id": "node_68540bd8-cc71-445d-83a2-61989efdb8c3",
+        "module": "task",
+        "name": "Create Request for Quotation",
+        "currency": "",
+        "targetRef": [
+            "node_69ece1d6-6ac8-450a-9cf2-e22be8303f50"
+        ],
+        "sourceRef": "node_779c2f53-c835-4d6c-9cd7-2ab8ad9349d8",
+        "gatewayDirection": ""
+    },
+    "node_0c24fd80-d017-437c-9459-ea036d8ced38": {
+        "id": "node_0c24fd80-d017-437c-9459-ea036d8ced38",
+        "module": "task",
+        "name": "Settle Conditions With Supplier",
+        "currency": "",
+        "targetRef": [
+            "node_dfcf1feb-cf27-461b-915c-4f8b20336991"
+        ],
+        "sourceRef": "node_cbf4efe8-4f5a-4478-9c78-011ea290accc",
+        "gatewayDirection": ""
+    },
+    "node_dfcf1feb-cf27-461b-915c-4f8b20336991": {
+        "id": "node_dfcf1feb-cf27-461b-915c-4f8b20336991",
+        "module": "task",
+        "name": "Create Purchase Order",
+        "currency": "",
+        "targetRef": [
+            "node_60532645-6e22-4214-9eb3-a56b8176aaca"
+        ],
+        "sourceRef": "node_0c24fd80-d017-437c-9459-ea036d8ced38",
+        "gatewayDirection": ""
+    },
+    "node_742e3b15-95b9-4d00-b0d2-967ba15b421b": {
+        "id": "node_742e3b15-95b9-4d00-b0d2-967ba15b421b",
+        "module": "task",
+        "name": "Approve Purchase Order for payment",
+        "currency": "",
+        "targetRef": [
+            "node_c976d719-875d-4b03-a238-1fa45c82da5a"
+        ],
+        "sourceRef": "node_336496d2-1a2a-4a32-8041-9449d5a74e82",
+        "gatewayDirection": ""
+    },
+    "node_c976d719-875d-4b03-a238-1fa45c82da5a": {
+        "id": "node_c976d719-875d-4b03-a238-1fa45c82da5a",
+        "module": "task",
+        "name": "Send Invoice",
+        "currency": "",
+        "targetRef": [
+            "node_081c673d-eafd-4ff6-96e3-a55e29702c4a"
+        ],
+        "sourceRef": "node_742e3b15-95b9-4d00-b0d2-967ba15b421b",
+        "gatewayDirection": ""
+    },
+    "node_336496d2-1a2a-4a32-8041-9449d5a74e82": {
+        "id": "node_336496d2-1a2a-4a32-8041-9449d5a74e82",
+        "module": "task",
+        "name": "Release Purchase Order",
+        "currency": "",
+        "targetRef": [
+            "node_742e3b15-95b9-4d00-b0d2-967ba15b421b"
+        ],
+        "sourceRef": "node_e77f953d-95bc-4e7c-b8a4-3d74855f8232",
+        "gatewayDirection": ""
+    },
+    "node_3db4d4a2-8a88-499e-a1fc-14c60a00f3db": {
+        "id": "node_3db4d4a2-8a88-499e-a1fc-14c60a00f3db",
+        "module": "task",
+        "name": "Create Purchase Requisition",
+        "currency": "",
+        "targetRef": [
+            "node_5e94bf07-2cd7-482e-9a4a-aa576f023af6"
+        ],
+        "sourceRef": "node_cc2cefa6-5baa-4e7d-835d-6e4c2d296e4a",
+        "gatewayDirection": ""
+    },
+    "node_2f8e874a-50b4-4be6-8154-1af32b78ad6e": {
+        "id": "node_2f8e874a-50b4-4be6-8154-1af32b78ad6e",
+        "module": "task",
+        "name": "Amend Purchase Requisition",
+        "currency": "",
+        "targetRef": [
+            "node_5e94bf07-2cd7-482e-9a4a-aa576f023af6"
+        ],
+        "sourceRef": "node_779c2f53-c835-4d6c-9cd7-2ab8ad9349d8",
+        "gatewayDirection": ""
+    },
+    "node_d7f9f0f3-9dd5-4652-aa5a-bdd626f337d2": {
+        "id": "node_d7f9f0f3-9dd5-4652-aa5a-bdd626f337d2",
+        "module": "task",
+        "name": "Create Quotation comparison Map",
+        "currency": "",
+        "targetRef": [
+            "node_636bed88-d50d-434e-8f6f-d19ac27de713"
+        ],
+        "sourceRef": "node_2fc5542a-89bc-413f-8051-3dcd1820d184",
+        "gatewayDirection": ""
+    },
+    "node_5e94bf07-2cd7-482e-9a4a-aa576f023af6": {
+        "id": "node_5e94bf07-2cd7-482e-9a4a-aa576f023af6",
+        "module": "task",
+        "name": "Analyze Purchase Requisition",
+        "currency": "",
+        "targetRef": [
+            "node_779c2f53-c835-4d6c-9cd7-2ab8ad9349d8"
+        ],
+        "sourceRef": [
+            "node_2f8e874a-50b4-4be6-8154-1af32b78ad6e",
+            "node_3db4d4a2-8a88-499e-a1fc-14c60a00f3db"
+        ],
+        "gatewayDirection": ""
+    },
+    "node_4cfa5de0-06b9-4d49-a960-a4daac6a4e8d": {
+        "id": "node_4cfa5de0-06b9-4d49-a960-a4daac6a4e8d",
+        "module": "task",
+        "name": "Settle Dispute With Supplier",
+        "currency": "",
+        "targetRef": [
+            "node_42899c44-0743-4825-bee7-22416790709e"
+        ],
+        "sourceRef": "node_48ae758f-55ec-4089-8723-081d4e505eec",
+        "gatewayDirection": ""
+    },
+    "node_d9c80b55-a333-40cf-8480-161d9b3d29ec": {
+        "id": "node_d9c80b55-a333-40cf-8480-161d9b3d29ec",
+        "module": "task",
+        "name": "Amend Request for Quotation",
+        "currency": "",
+        "targetRef": [
+            "node_69ece1d6-6ac8-450a-9cf2-e22be8303f50"
+        ],
+        "sourceRef": "node_fb74c526-43c5-491b-834a-eaf404c7eaf6",
+        "gatewayDirection": ""
+    },
+    "node_e77f953d-95bc-4e7c-b8a4-3d74855f8232": {
+        "id": "node_e77f953d-95bc-4e7c-b8a4-3d74855f8232",
+        "module": "task",
+        "name": "Deliver Goods Services",
+        "currency": "",
+        "targetRef": [
+            "node_336496d2-1a2a-4a32-8041-9449d5a74e82"
+        ],
+        "sourceRef": "node_60532645-6e22-4214-9eb3-a56b8176aaca",
+        "gatewayDirection": ""
+    },
+    "node_cbf4efe8-4f5a-4478-9c78-011ea290accc": {
+        "id": "node_cbf4efe8-4f5a-4478-9c78-011ea290accc",
+        "module": "task",
+        "name": "Choose best option",
+        "currency": "",
+        "targetRef": [
+            "node_0c24fd80-d017-437c-9459-ea036d8ced38"
+        ],
+        "sourceRef": "node_636bed88-d50d-434e-8f6f-d19ac27de713",
+        "gatewayDirection": ""
+    },
+    "node_081c673d-eafd-4ff6-96e3-a55e29702c4a": {
+        "id": "node_081c673d-eafd-4ff6-96e3-a55e29702c4a",
+        "module": "task",
+        "name": "Release Suppliers Invoice",
+        "currency": "",
+        "targetRef": [
+            "node_48ae758f-55ec-4089-8723-081d4e505eec"
+        ],
+        "sourceRef": "node_c976d719-875d-4b03-a238-1fa45c82da5a",
+        "gatewayDirection": ""
+    },
+    "node_2fc5542a-89bc-413f-8051-3dcd1820d184": {
+        "id": "node_2fc5542a-89bc-413f-8051-3dcd1820d184",
+        "module": "task",
+        "name": "Send Request for Quotation to Supplier",
+        "currency": "",
+        "targetRef": [
+            "node_d7f9f0f3-9dd5-4652-aa5a-bdd626f337d2"
+        ],
+        "sourceRef": "node_fb74c526-43c5-491b-834a-eaf404c7eaf6",
+        "gatewayDirection": ""
+    },
+    "node_ed6d2a94-7a4e-4a47-8280-4ed0057a048f": {
+        "id": "node_ed6d2a94-7a4e-4a47-8280-4ed0057a048f",
+        "module": "task",
+        "name": "Pay Invoice",
+        "currency": "",
+        "targetRef": [
+            "node_62374f0d-327e-4798-b4fb-f9a67f8ef7ae"
+        ],
+        "sourceRef": "node_42899c44-0743-4825-bee7-22416790709e",
+        "gatewayDirection": ""
+    },
+    "node_60532645-6e22-4214-9eb3-a56b8176aaca": {
+        "id": "node_60532645-6e22-4214-9eb3-a56b8176aaca",
+        "module": "task",
+        "name": "Confirm Purchase Order",
+        "currency": "",
+        "targetRef": [
+            "node_e77f953d-95bc-4e7c-b8a4-3d74855f8232"
+        ],
+        "sourceRef": "node_dfcf1feb-cf27-461b-915c-4f8b20336991",
+        "gatewayDirection": ""
+    },
+    "node_48ae758f-55ec-4089-8723-081d4e505eec": {
+        "id": "node_48ae758f-55ec-4089-8723-081d4e505eec",
+        "module": "decide",
+        "name": "",
+        "currency": "",
+        "targetRef": [
+            "node_4cfa5de0-06b9-4d49-a960-a4daac6a4e8d",
+            "node_42899c44-0743-4825-bee7-22416790709e"
+        ],
+        "sourceRef": "node_081c673d-eafd-4ff6-96e3-a55e29702c4a",
+        "gatewayDirection": "Diverging",
+        "Gateway_Type": "XOR",
+        "Gateway_ID": "node_48ae758f-55ec-4089-8723-081d4e505eec",
+        "Branch_Mapping": {
+            "node_4cfa5de0-06b9-4d49-a960-a4daac6a4e8d": "Settle Dispute With Supplier",
+            "node_42899c44-0743-4825-bee7-22416790709e": "Authorize Suppliers Invoice payment"
+        },
+        "Probability": {}
+    },
+    "node_fb74c526-43c5-491b-834a-eaf404c7eaf6": {
+        "id": "node_fb74c526-43c5-491b-834a-eaf404c7eaf6",
+        "module": "decide",
+        "name": "",
+        "currency": "",
+        "targetRef": [
+            "node_d9c80b55-a333-40cf-8480-161d9b3d29ec",
+            "node_2fc5542a-89bc-413f-8051-3dcd1820d184"
+        ],
+        "sourceRef": "node_69ece1d6-6ac8-450a-9cf2-e22be8303f50",
+        "gatewayDirection": "Diverging",
+        "Gateway_Type": "XOR",
+        "Gateway_ID": "node_fb74c526-43c5-491b-834a-eaf404c7eaf6",
+        "Branch_Mapping": {
+            "node_d9c80b55-a333-40cf-8480-161d9b3d29ec": "Amend Request for Quotation",
+            "node_2fc5542a-89bc-413f-8051-3dcd1820d184": "Send Request for Quotation to Supplier"
+        },
+        "Probability": {}
+    },
+    "node_779c2f53-c835-4d6c-9cd7-2ab8ad9349d8": {
+        "id": "node_779c2f53-c835-4d6c-9cd7-2ab8ad9349d8",
+        "module": "decide",
+        "name": "",
+        "currency": "",
+        "targetRef": [
+            "node_2f8e874a-50b4-4be6-8154-1af32b78ad6e",
+            "node_68540bd8-cc71-445d-83a2-61989efdb8c3"
+        ],
+        "sourceRef": "node_5e94bf07-2cd7-482e-9a4a-aa576f023af6",
+        "gatewayDirection": "Diverging",
+        "Gateway_Type": "XOR",
+        "Gateway_ID": "node_779c2f53-c835-4d6c-9cd7-2ab8ad9349d8",
+        "Branch_Mapping": {
+            "node_2f8e874a-50b4-4be6-8154-1af32b78ad6e": "Amend Purchase Requisition",
+            "node_68540bd8-cc71-445d-83a2-61989efdb8c3": "Create Request for Quotation"
+        },
+        "Probability": {}
+    }
+}

@@ -1,0 +1,283 @@
+
+                                      ARENA Simulation Results
+                                            8618871234184
+
+                                  Summary for Replication 1 of 1
+
+Project: Unnamed Project                                             Run execution date :11/18/2026
+Analyst: Rockwell Automation                                         Model revision date:11/18/2026
+
+Replication ended at time      : 24883200.0 Seconds 
+Base Time Units: Seconds
+
+                                           TALLY VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Observations
+___________________________________________________________________________________________________
+
+Record 173                                  300.50     (Corr)     1.0000     600.00        600    
+Record 41                                   1.0830     .02099     1.0000     2.0000        602    
+Record 42                                   1.1651E+07 (Corr)     3787.1     2.4812E+07    602    
+Record 43                                   301.50     (Corr)     1.0000     602.00        602    
+Record 181                                  1.1250     .02901     1.0000     2.0000        600    
+Record 182                                  1.1764E+07 (Corr)     1.6533E+05 2.4868E+07    600    
+Record 183                                  300.50     (Corr)     1.0000     600.00        600    
+Record 51                                   1.4988     .06862     1.0000     3.0000       1275    
+Record 52                                   1.2175E+07 (Corr)     3965.2     2.4818E+07   1275    
+Record 53                                   314.09     (Corr)     1.0000     602.00       1275    
+Record 191                                  1.1590     (Insuf)    1.0000     3.0000        132    
+Record 192                                  1.1444E+07 (Insuf)    1.6560E+05 2.4659E+07    132    
+Record 193                                  292.87     (Insuf)    1.0000     594.00        132    
+Record 61                                   1.0624     .02661     1.0000     3.0000        673    
+Record 62                                   1.2640E+07 (Corr)     5303.2     2.4818E+07    673    
+Record 63                                   325.35     (Corr)     1.0000     602.00        673    
+Record 71                                   1.4435     .07247     1.0000     3.0000        602    
+Record 72                                   1.1657E+07 (Corr)     13506.     2.4820E+07    602    
+Record 73                                   301.50     (Corr)     1.0000     602.00        602    
+Record 81                                   1.4285     .05293     1.0000     3.0000        602    
+Record 82                                   1.1662E+07 (Corr)     22157.     2.4826E+07    602    
+Record 83                                   301.50     (Corr)     1.0000     602.00        602    
+Record 91                                   1.0299     .01755     1.0000     3.0000        602    
+Record 92                                   1.1675E+07 (Corr)     34422.     2.4839E+07    602    
+Record 93                                   301.50     (Corr)     1.0000     602.00        602    
+Record 101                                  1.0000     .00000     1.0000     1.0000        602    
+Record 102                                  1.1676E+07 (Corr)     35657.     2.4840E+07    602    
+Record 103                                  301.50     (Corr)     1.0000     602.00        602    
+Record 111                                  1.5980     .04486     1.0000     3.0000        602    
+Record 112                                  1.1676E+07 (Corr)     35657.     2.4840E+07    602    
+Record 113                                  301.50     (Corr)     1.0000     602.00        602    
+Record 121                                  1.5780     .05983     1.0000     3.0000        602    
+Record 122                                  1.1709E+07 (Corr)     68006.     2.4872E+07    602    
+Record 123                                  301.50     (Corr)     1.0000     602.00        602    
+Record 201                                  1.1050     .02654     1.0000     2.0000        600    
+Record 202                                  1.1769E+07 (Corr)     1.7223E+05 2.4868E+07    600    
+Record 203                                  300.50     (Corr)     1.0000     600.00        600    
+Record 131                                  2.3720     .08362     1.0000     5.0000        602    
+Record 132                                  1.1710E+07 (Corr)     68555.     2.4872E+07    602    
+Record 133                                  301.50     (Corr)     1.0000     602.00        602    
+Record 211                                  1.0466     .02120     1.0000     2.0000        600    
+Record 212                                  1.1769E+07 (Corr)     1.7223E+05 2.4868E+07    600    
+Record 213                                  300.50     (Corr)     1.0000     600.00        600    
+Record 141                                  2.3733     .07065     1.0000     5.0000        600    
+Record 142                                  1.1672E+07 (Corr)     73539.     2.4776E+07    600    
+Record 143                                  300.50     (Corr)     1.0000     600.00        600    
+Record 11                                   1.0780     .02016     1.0000     2.0000        602    
+Record 12                                   1.1645E+07 (Corr)     .00000     2.4806E+07    602    
+Record 13                                   301.50     (Corr)     1.0000     602.00        602    
+Record 151                                  1.0016     .00345     1.0000     2.0000        600    
+Record 152                                  1.1763E+07 (Corr)     1.6521E+05 2.4868E+07    600    
+Record 153                                  300.50     (Corr)     1.0000     600.00        600    
+Record 21                                   1.1004     .02007     1.0000     2.0000        617    
+Record 22                                   1.1730E+07 (Corr)     1828.0     2.4808E+07    617    
+Record 23                                   303.48     (Corr)     1.0000     602.00        617    
+Record 161                                  1.4850     .07202     1.0000     3.0000        600    
+Record 162                                  1.1764E+07 (Corr)     1.6527E+05 2.4868E+07    600    
+Record 163                                  300.50     (Corr)     1.0000     600.00        600    
+Record 31                                   1.1333     (Insuf)    1.0000     2.0000         15    
+Record 32                                   1.5050E+07 (Insuf)    3.3678E+06 2.3587E+07     15    
+Record 33                                   383.00     (Insuf)    94.000     577.00         15    
+Record 171                                  1.8333     .09962     1.0000     5.0000        600    
+Record 172                                  1.1764E+07 (Corr)     1.6533E+05 2.4868E+07    600    
+Entity 1.VATime                             .00000     .00000     .00000     .00000        600    
+Entity 1.NVATime                            .00000     .00000     .00000     .00000        600    
+Entity 1.WaitTime                           6090.0     2388.5     .00000     87869.        600    
+Entity 1.TranTime                           .00000     .00000     .00000     .00000        600    
+Entity 1.OtherTime                          1.6226E+05 1148.6     1.4423E+05 2.0701E+05    600    
+Entity 1.TotalTime                          1.6835E+05 2368.6     1.4454E+05 2.7935E+05    600    
+Settle Dispute With Supplier.Queue.Waiting  .00000     (Insuf)    .00000     .00000        132    
+Approve Purchase Order for payment.Queue.W  885.16     341.92     .00000     24753.        600    
+Create Purchase Order.Queue.WaitingTime     636.11     272.18     .00000     21631.        602    
+Authorize Suppliers Invoice payment.Queue.  .90667     1.3091     .00000     287.00        600    
+Create Request for Quotation.Queue.Waiting  .00000     .00000     .00000     .00000        602    
+Settle Conditions With Supplier.Queue.Wait  312.14     158.24     .00000     16400.        602    
+Amend Purchase Requisition.Queue.WaitingTi  .00000     (Insuf)    .00000     .00000         15    
+Choose best option.Queue.WaitingTime        .00000     .00000     .00000     .00000        602    
+Send Request for Quotation to Supplier.Que  681.58     300.01     .00000     21535.        602    
+Confirm Purchase Order.Queue.WaitingTime    805.61     522.05     .00000     43545.        602    
+Pay Invoice.Queue.WaitingTime               .98500     2.0365     .00000     591.00        600    
+Create Purchase Requisition.Queue.WaitingT  .00000     .00000     .00000     .00000        602    
+Deliver Goods Services.Queue.WaitingTime    287.72     266.56     .00000     32987.        602    
+Release Suppliers Invoice.Queue.WaitingTim  24.606     48.189     .00000     13993.        600    
+Analyze Request for Quotation.Queue.Waitin  669.42     289.38     .00000     22512.       1275    
+Release Purchase Order.Queue.WaitingTime    .00000     .00000     .00000     .00000        600    
+Analyze Purchase Requisition.Queue.Waiting  .00000     .00000     .00000     .00000        617    
+Amend Request for Quotation.Queue.WaitingT  .00000     .00000     .00000     .00000        673    
+Analyze Quotation Comparison Map.Queue.Wai  .00000     .00000     .00000     .00000        602    
+Send Invoice.Queue.WaitingTime              503.93     467.24     .00000     44207.        600    
+Create Quotation comparison Map.Queue.Wait  517.88     265.14     .00000     23997.        602    
+
+                                     DISCRETE-CHANGE VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Final Value
+___________________________________________________________________________________________________
+
+Entity 1.WIP                                4.0661     .35663     .00000     13.000     2.0000    
+Karel de Groot.NumberBusy                   .42329     .04110     .00000     1.0000     .00000    
+Karel de Groot.NumberScheduled              1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Karel de Groot.Utilization                  .42329     .04110     .00000     1.0000     .00000    
+Karen Clarens.NumberBusy                    .28754     (Insuf)    .00000     1.0000     .00000    
+Karen Clarens.NumberScheduled               1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Karen Clarens.Utilization                   .28754     (Insuf)    .00000     1.0000     .00000    
+Miu Hanwan.NumberBusy                       .00000     (Insuf)    .00000     .00000     .00000    
+Miu Hanwan.NumberScheduled                  1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Miu Hanwan.Utilization                      .00000     (Insuf)    .00000     .00000     .00000    
+Francis Odell.NumberBusy                    .00000     (Insuf)    .00000     .00000     .00000    
+Francis Odell.NumberScheduled               1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Francis Odell.Utilization                   .00000     (Insuf)    .00000     .00000     .00000    
+Sean Manney.NumberBusy                      .74768     .03685     .00000     1.0000     1.0000    
+Sean Manney.NumberScheduled                 1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Sean Manney.Utilization                     .74768     .03685     .00000     1.0000     1.0000    
+Francois de Perrier.NumberBusy              .49727     .03436     .00000     1.0000     .00000    
+Francois de Perrier.NumberScheduled         1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Francois de Perrier.Utilization             .49727     .03436     .00000     1.0000     .00000    
+Immanuel Karagianni.NumberBusy              .02952     .00261     .00000     1.0000     .00000    
+Immanuel Karagianni.NumberScheduled         1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Immanuel Karagianni.Utilization             .02952     .00261     .00000     1.0000     .00000    
+Clement Duchot.NumberBusy                   .00000     (Insuf)    .00000     .00000     .00000    
+Clement Duchot.NumberScheduled              1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Clement Duchot.Utilization                  .00000     (Insuf)    .00000     .00000     .00000    
+Magdalena Predutta.NumberBusy               .35368     .03381     .00000     1.0000     .00000    
+Magdalena Predutta.NumberScheduled          1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Magdalena Predutta.Utilization              .35368     .03381     .00000     1.0000     .00000    
+Tesca Lobes.NumberBusy                      2.4113E-06 (Insuf)    .00000     1.0000     .00000    
+Tesca Lobes.NumberScheduled                 1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Tesca Lobes.Utilization                     2.4113E-06 (Insuf)    .00000     1.0000     .00000    
+Penn Osterwalder.NumberBusy                 1.3029E-04 (Insuf)    .00000     1.0000     .00000    
+Penn Osterwalder.NumberScheduled            1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Penn Osterwalder.Utilization                1.3029E-04 (Insuf)    .00000     1.0000     .00000    
+Anna Kaufmann.NumberBusy                    7.8426E-04 (Insuf)    .00000     1.0000     .00000    
+Anna Kaufmann.NumberScheduled               1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Anna Kaufmann.Utilization                   7.8426E-04 (Insuf)    .00000     1.0000     .00000    
+Alberto Duport.NumberBusy                   .00000     (Insuf)    .00000     .00000     .00000    
+Alberto Duport.NumberScheduled              1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Alberto Duport.Utilization                  .00000     (Insuf)    .00000     .00000     .00000    
+Maris Freeman.NumberBusy                    .00995     (Insuf)    .00000     1.0000     .00000    
+Maris Freeman.NumberScheduled               1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Maris Freeman.Utilization                   .00995     (Insuf)    .00000     1.0000     .00000    
+Kim Passa.NumberBusy                        .07784     .00560     .00000     1.0000     .00000    
+Kim Passa.NumberScheduled                   1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Kim Passa.Utilization                       .07784     .00560     .00000     1.0000     .00000    
+Christian Francois.NumberBusy               .00000     (Insuf)    .00000     .00000     .00000    
+Christian Francois.NumberScheduled          1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Christian Francois.Utilization              .00000     (Insuf)    .00000     .00000     .00000    
+Anne Olwada.NumberBusy                      5.7172E-05 (Insuf)    .00000     1.0000     .00000    
+Anne Olwada.NumberScheduled                 1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Anne Olwada.Utilization                     5.7172E-05 (Insuf)    .00000     1.0000     .00000    
+Esmeralda Clay.NumberBusy                   .18994     (Insuf)    .00000     1.0000     .00000    
+Esmeralda Clay.NumberScheduled              1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Esmeralda Clay.Utilization                  .18994     (Insuf)    .00000     1.0000     .00000    
+Esmana Liubiata.NumberBusy                  .00347     (Insuf)    .00000     1.0000     .00000    
+Esmana Liubiata.NumberScheduled             1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Esmana Liubiata.Utilization                 .00347     (Insuf)    .00000     1.0000     .00000    
+Pedro Alvares.NumberBusy                    .02641     .00793     .00000     1.0000     .00000    
+Pedro Alvares.NumberScheduled               1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Pedro Alvares.Utilization                   .02641     .00793     .00000     1.0000     .00000    
+Kiu Kan.NumberBusy                          .59166     (Insuf)    .00000     1.0000     1.0000    
+Kiu Kan.NumberScheduled                     1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Kiu Kan.Utilization                         .59166     (Insuf)    .00000     1.0000     1.0000    
+Heinz Gutschmidt.NumberBusy                 .08446     .00743     .00000     1.0000     .00000    
+Heinz Gutschmidt.NumberScheduled            1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Heinz Gutschmidt.Utilization                .08446     .00743     .00000     1.0000     .00000    
+Nico Ojenbeer.NumberBusy                    .00000     (Insuf)    .00000     .00000     .00000    
+Nico Ojenbeer.NumberScheduled               1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Nico Ojenbeer.Utilization                   .00000     (Insuf)    .00000     .00000     .00000    
+Karalda Nimwada.NumberBusy                  .09847     .01826     .00000     1.0000     .00000    
+Karalda Nimwada.NumberScheduled             1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Karalda Nimwada.Utilization                 .09847     .01826     .00000     1.0000     .00000    
+Carmen Finacse.NumberBusy                   .49563     .05679     .00000     1.0000     .00000    
+Carmen Finacse.NumberScheduled              1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Carmen Finacse.Utilization                  .49563     .05679     .00000     1.0000     .00000    
+Fjodor Kowalski.NumberBusy                  4.9552E-05 (Insuf)    .00000     1.0000     .00000    
+Fjodor Kowalski.NumberScheduled             1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Fjodor Kowalski.Utilization                 4.9552E-05 (Insuf)    .00000     1.0000     .00000    
+Elvira Lores.NumberBusy                     .00144     1.1674E-04 .00000     1.0000     .00000    
+Elvira Lores.NumberScheduled                1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Elvira Lores.Utilization                    .00144     1.1674E-04 .00000     1.0000     .00000    
+Settle Dispute With Supplier.Queue.NumberI  .00000     (Insuf)    .00000     .00000     .00000    
+Approve Purchase Order for payment.Queue.N  .02134     (Insuf)    .00000     2.0000     .00000    
+Create Purchase Order.Queue.NumberInQueue   .01539     (Insuf)    .00000     2.0000     .00000    
+Authorize Suppliers Invoice payment.Queue.  2.1862E-05 (Insuf)    .00000     1.0000     .00000    
+Create Request for Quotation.Queue.NumberI  .00000     (Insuf)    .00000     .00000     .00000    
+Settle Conditions With Supplier.Queue.Numb  .00755     (Insuf)    .00000     2.0000     .00000    
+Amend Purchase Requisition.Queue.NumberInQ  .00000     (Insuf)    .00000     .00000     .00000    
+Choose best option.Queue.NumberInQueue      .00000     (Insuf)    .00000     .00000     .00000    
+Send Request for Quotation to Supplier.Que  .01649     (Insuf)    .00000     3.0000     .00000    
+Confirm Purchase Order.Queue.NumberInQueue  .01949     (Insuf)    .00000     2.0000     .00000    
+Pay Invoice.Queue.NumberInQueue             2.3751E-05 (Insuf)    .00000     1.0000     .00000    
+Create Purchase Requisition.Queue.NumberIn  .00000     (Insuf)    .00000     .00000     .00000    
+Deliver Goods Services.Queue.NumberInQueue  .00696     (Insuf)    .00000     2.0000     .00000    
+Release Suppliers Invoice.Queue.NumberInQu  5.9333E-04 (Insuf)    .00000     1.0000     .00000    
+Analyze Request for Quotation.Queue.Number  .03430     .01716     .00000     3.0000     .00000    
+Release Purchase Order.Queue.NumberInQueue  .00000     (Insuf)    .00000     .00000     .00000    
+Analyze Purchase Requisition.Queue.NumberI  .00000     (Insuf)    .00000     .00000     .00000    
+Amend Request for Quotation.Queue.NumberIn  .00000     (Insuf)    .00000     .00000     .00000    
+Analyze Quotation Comparison Map.Queue.Num  .00000     (Insuf)    .00000     .00000     .00000    
+Send Invoice.Queue.NumberInQueue            .01215     (Insuf)    .00000     2.0000     .00000    
+Create Quotation comparison Map.Queue.Numb  .01253     (Insuf)    .00000     2.0000     .00000    
+
+                                             OUTPUTS
+
+Identifier                                   Value
+_____________________________________________________________
+
+Entity 1.NumberIn                           602.00    
+Entity 1.NumberOut                          600.00    
+Karel de Groot.NumberSeized                 2251.0    
+Karel de Groot.ScheduledUtilization         .42329    
+Karen Clarens.NumberSeized                  336.00    
+Karen Clarens.ScheduledUtilization          .28754    
+Miu Hanwan.NumberSeized                     .00000    
+Miu Hanwan.ScheduledUtilization             .00000    
+Francis Odell.NumberSeized                  .00000    
+Francis Odell.ScheduledUtilization          .00000    
+Sean Manney.NumberSeized                    416.00    
+Sean Manney.ScheduledUtilization            .74768    
+Francois de Perrier.NumberSeized            905.00    
+Francois de Perrier.ScheduledUtilization    .49727    
+Immanuel Karagianni.NumberSeized            635.00    
+Immanuel Karagianni.ScheduledUtilization    .02952    
+Clement Duchot.NumberSeized                 .00000    
+Clement Duchot.ScheduledUtilization         .00000    
+Magdalena Predutta.NumberSeized             1128.0    
+Magdalena Predutta.ScheduledUtilization     .35368    
+Tesca Lobes.NumberSeized                    603.00    
+Tesca Lobes.ScheduledUtilization            2.4113E-06
+Penn Osterwalder.NumberSeized               2.0000    
+Penn Osterwalder.ScheduledUtilization       1.3029E-04
+Anna Kaufmann.NumberSeized                  16.000    
+Anna Kaufmann.ScheduledUtilization          7.8426E-04
+Alberto Duport.NumberSeized                 .00000    
+Alberto Duport.ScheduledUtilization         .00000    
+Maris Freeman.NumberSeized                  62.000    
+Maris Freeman.ScheduledUtilization          .00995    
+Kim Passa.NumberSeized                      1752.0    
+Kim Passa.ScheduledUtilization              .07784    
+Christian Francois.NumberSeized             .00000    
+Christian Francois.ScheduledUtilization     .00000    
+Anne Olwada.NumberSeized                    1.0000    
+Anne Olwada.ScheduledUtilization            5.7172E-05
+Esmeralda Clay.NumberSeized                 166.00    
+Esmeralda Clay.ScheduledUtilization         .18994    
+Esmana Liubiata.NumberSeized                47.000    
+Esmana Liubiata.ScheduledUtilization        .00347    
+Pedro Alvares.NumberSeized                  729.00    
+Pedro Alvares.ScheduledUtilization          .02641    
+Kiu Kan.NumberSeized                        523.00    
+Kiu Kan.ScheduledUtilization                .59166    
+Heinz Gutschmidt.NumberSeized               595.00    
+Heinz Gutschmidt.ScheduledUtilization       .08446    
+Nico Ojenbeer.NumberSeized                  .00000    
+Nico Ojenbeer.ScheduledUtilization          .00000    
+Karalda Nimwada.NumberSeized                1202.0    
+Karalda Nimwada.ScheduledUtilization        .09847    
+Carmen Finacse.NumberSeized                 363.00    
+Carmen Finacse.ScheduledUtilization         .49563    
+Fjodor Kowalski.NumberSeized                1.0000    
+Fjodor Kowalski.ScheduledUtilization        4.9552E-05
+Elvira Lores.NumberSeized                   599.00    
+Elvira Lores.ScheduledUtilization           .00144    
+System.NumberOut                            600.00    
+
+
+Simulation run time: 0.05 minutes.
+Simulation run complete.

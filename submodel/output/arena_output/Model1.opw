@@ -1,0 +1,71 @@
+[RESOURCES]
+Karel de Groot
+Karen Clarens
+Sean Manney
+Francois de Perrier
+Immanuel Karagianni
+Magdalena Predutta
+Tesca Lobes
+Anna Kaufmann
+Maris Freeman
+Kim Passa
+Esmeralda Clay
+Esmana Liubiata
+Pedro Alvares
+Kiu Kan
+Heinz Gutschmidt
+Karalda Nimwada
+Carmen Finacse
+Fjodor Kowalski
+Elvira Lores
+[VARIABLES]
+Decide1.NumberOut False
+Send Request for Quotation to Supplier.NumberOut
+Analyze Purchase Requisition.NumberOut
+Settle Dispute With Supplier.NumberIn
+Approve Purchase Order for payment.NumberIn
+Create Purchase Requisition.NumberOut
+Decide3.NumberOut True
+Create Purchase Order.NumberOut
+Pay Invoice.NumberOut
+Create Request for Quotation.NumberOut
+Decide2.NumberOut False
+Amend Purchase Requisition.NumberOut
+Analyze Quotation Comparison Map.NumberIn
+Settle Dispute With Supplier.NumberOut
+Create Quotation comparison Map.NumberOut
+Amend Request for Quotation.NumberOut
+Analyze Request for Quotation.NumberIn
+Create Purchase Order.NumberIn
+Amend Purchase Requisition.NumberIn
+Create Request for Quotation.NumberIn
+Release Suppliers Invoice.NumberOut
+Release Purchase Order.NumberOut
+Deliver Goods Services.NumberOut
+Create1.NumberOut
+Release Suppliers Invoice.NumberIn
+Decide3.NumberOut False
+Settle Conditions With Supplier.NumberOut
+Authorize Suppliers Invoice payment.NumberIn
+Pay Invoice.NumberIn
+Confirm Purchase Order.NumberOut
+Create Quotation comparison Map.NumberIn
+Decide1.NumberOut True
+Amend Request for Quotation.NumberIn
+Approve Purchase Order for payment.NumberOut
+Dispose1.NumberOut
+Send Request for Quotation to Supplier.NumberIn
+Release Purchase Order.NumberIn
+Deliver Goods Services.NumberIn
+Send Invoice.NumberOut
+Analyze Request for Quotation.NumberOut
+Confirm Purchase Order.NumberIn
+Decide2.NumberOut True
+Send Invoice.NumberIn
+Create Purchase Requisition.NumberIn
+Authorize Suppliers Invoice payment.NumberOut
+Settle Conditions With Supplier.NumberIn
+Analyze Quotation Comparison Map.NumberOut
+Choose best option.NumberIn
+Choose best option.NumberOut
+Analyze Purchase Requisition.NumberIn

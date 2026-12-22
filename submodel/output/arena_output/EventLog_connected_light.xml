@@ -1,0 +1,116 @@
+<?xml version="1.0" ?>
+<ns0:definitions xmlns:ns0="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" targetNamespace="http://www.omg.org/bpmn20" exporter="ProM. http://www.promtools.org/prom6" exporterVersion="6.3" xsi:schemaLocation="http://www.omg.org/spec/BPMN/20100524/MODEL BPMN20.xsd">
+  <startEvent id="node_cc2cefa6-5baa-4e7d-835d-6e4c2d296e4a" name="" targetRef="node_3db4d4a2-8a88-499e-a1fc-14c60a00f3db"/>
+  <endEvent id="node_62374f0d-327e-4798-b4fb-f9a67f8ef7ae" name="" sourceRef="node_ed6d2a94-7a4e-4a47-8280-4ed0057a048f"/>
+  <task id="node_69ece1d6-6ac8-450a-9cf2-e22be8303f50" name="Analyze Request for Quotation" targetRef="node_fb74c526-43c5-491b-834a-eaf404c7eaf6" sourceRef="node_c4430462-d5a5-4c30-be24-2d0b5cd1e5ee">
+    <ns0:standardLoopCharacteristics testBefore="false"/>
+  </task>
+  <task id="node_636bed88-d50d-434e-8f6f-d19ac27de713" name="Analyze Quotation Comparison Map" sourceRef="node_d7f9f0f3-9dd5-4652-aa5a-bdd626f337d2" targetRef="node_cbf4efe8-4f5a-4478-9c78-011ea290accc">
+    <ns0:standardLoopCharacteristics testBefore="false"/>
+  </task>
+  <task id="node_42899c44-0743-4825-bee7-22416790709e" name="Authorize Suppliers Invoice payment" targetRef="node_ed6d2a94-7a4e-4a47-8280-4ed0057a048f" sourceRef="node_a30b4b44-c8cd-4b80-bed5-fd17260ccea6">
+    <ns0:standardLoopCharacteristics testBefore="false"/>
+  </task>
+  <task id="node_68540bd8-cc71-445d-83a2-61989efdb8c3" name="Create Request for Quotation" sourceRef="node_779c2f53-c835-4d6c-9cd7-2ab8ad9349d8" targetRef="node_c4430462-d5a5-4c30-be24-2d0b5cd1e5ee">
+    <ns0:standardLoopCharacteristics testBefore="false"/>
+  </task>
+  <task id="node_0c24fd80-d017-437c-9459-ea036d8ced38" name="Settle Conditions With Supplier" sourceRef="node_cbf4efe8-4f5a-4478-9c78-011ea290accc" targetRef="node_dfcf1feb-cf27-461b-915c-4f8b20336991">
+    <ns0:standardLoopCharacteristics testBefore="false"/>
+  </task>
+  <task id="node_dfcf1feb-cf27-461b-915c-4f8b20336991" name="Create Purchase Order" targetRef="node_60532645-6e22-4214-9eb3-a56b8176aaca" sourceRef="node_0c24fd80-d017-437c-9459-ea036d8ced38">
+    <ns0:standardLoopCharacteristics testBefore="false"/>
+  </task>
+  <task id="node_742e3b15-95b9-4d00-b0d2-967ba15b421b" name="Approve Purchase Order for payment" targetRef="node_c976d719-875d-4b03-a238-1fa45c82da5a" sourceRef="node_336496d2-1a2a-4a32-8041-9449d5a74e82">
+    <ns0:standardLoopCharacteristics testBefore="false"/>
+  </task>
+  <task id="node_c976d719-875d-4b03-a238-1fa45c82da5a" name="Send Invoice" sourceRef="node_742e3b15-95b9-4d00-b0d2-967ba15b421b" targetRef="node_081c673d-eafd-4ff6-96e3-a55e29702c4a">
+    <ns0:standardLoopCharacteristics testBefore="false"/>
+  </task>
+  <task id="node_336496d2-1a2a-4a32-8041-9449d5a74e82" name="Release Purchase Order" sourceRef="node_e77f953d-95bc-4e7c-b8a4-3d74855f8232" targetRef="node_742e3b15-95b9-4d00-b0d2-967ba15b421b">
+    <ns0:standardLoopCharacteristics testBefore="false"/>
+  </task>
+  <task id="node_3db4d4a2-8a88-499e-a1fc-14c60a00f3db" name="Create Purchase Requisition" sourceRef="node_cc2cefa6-5baa-4e7d-835d-6e4c2d296e4a" targetRef="node_9148232e-e43e-412b-99b6-b2f895f7ab6e">
+    <ns0:standardLoopCharacteristics testBefore="false"/>
+  </task>
+  <task id="node_2f8e874a-50b4-4be6-8154-1af32b78ad6e" name="Amend Purchase Requisition" sourceRef="node_779c2f53-c835-4d6c-9cd7-2ab8ad9349d8" targetRef="node_9148232e-e43e-412b-99b6-b2f895f7ab6e">
+    <ns0:standardLoopCharacteristics testBefore="false"/>
+  </task>
+  <task id="node_d7f9f0f3-9dd5-4652-aa5a-bdd626f337d2" name="Create Quotation comparison Map" targetRef="node_636bed88-d50d-434e-8f6f-d19ac27de713" sourceRef="node_2fc5542a-89bc-413f-8051-3dcd1820d184">
+    <ns0:standardLoopCharacteristics testBefore="false"/>
+  </task>
+  <task id="node_5e94bf07-2cd7-482e-9a4a-aa576f023af6" name="Analyze Purchase Requisition" targetRef="node_779c2f53-c835-4d6c-9cd7-2ab8ad9349d8" sourceRef="node_9148232e-e43e-412b-99b6-b2f895f7ab6e">
+    <ns0:standardLoopCharacteristics testBefore="false"/>
+  </task>
+  <task id="node_4cfa5de0-06b9-4d49-a960-a4daac6a4e8d" name="Settle Dispute With Supplier" sourceRef="node_48ae758f-55ec-4089-8723-081d4e505eec" targetRef="node_a30b4b44-c8cd-4b80-bed5-fd17260ccea6">
+    <ns0:standardLoopCharacteristics testBefore="false"/>
+  </task>
+  <task id="node_d9c80b55-a333-40cf-8480-161d9b3d29ec" name="Amend Request for Quotation" sourceRef="node_fb74c526-43c5-491b-834a-eaf404c7eaf6" targetRef="node_c4430462-d5a5-4c30-be24-2d0b5cd1e5ee">
+    <ns0:standardLoopCharacteristics testBefore="false"/>
+  </task>
+  <task id="node_e77f953d-95bc-4e7c-b8a4-3d74855f8232" name="Deliver Goods Services" targetRef="node_336496d2-1a2a-4a32-8041-9449d5a74e82" sourceRef="node_60532645-6e22-4214-9eb3-a56b8176aaca">
+    <ns0:standardLoopCharacteristics testBefore="false"/>
+  </task>
+  <task id="node_cbf4efe8-4f5a-4478-9c78-011ea290accc" name="Choose best option" targetRef="node_0c24fd80-d017-437c-9459-ea036d8ced38" sourceRef="node_636bed88-d50d-434e-8f6f-d19ac27de713">
+    <ns0:standardLoopCharacteristics testBefore="false"/>
+  </task>
+  <task id="node_081c673d-eafd-4ff6-96e3-a55e29702c4a" name="Release Suppliers Invoice" sourceRef="node_c976d719-875d-4b03-a238-1fa45c82da5a" targetRef="node_48ae758f-55ec-4089-8723-081d4e505eec">
+    <ns0:standardLoopCharacteristics testBefore="false"/>
+  </task>
+  <task id="node_2fc5542a-89bc-413f-8051-3dcd1820d184" name="Send Request for Quotation to Supplier" targetRef="node_d7f9f0f3-9dd5-4652-aa5a-bdd626f337d2" sourceRef="node_fb74c526-43c5-491b-834a-eaf404c7eaf6">
+    <ns0:standardLoopCharacteristics testBefore="false"/>
+  </task>
+  <task id="node_ed6d2a94-7a4e-4a47-8280-4ed0057a048f" name="Pay Invoice" sourceRef="node_42899c44-0743-4825-bee7-22416790709e" targetRef="node_62374f0d-327e-4798-b4fb-f9a67f8ef7ae">
+    <ns0:standardLoopCharacteristics testBefore="false"/>
+  </task>
+  <task id="node_60532645-6e22-4214-9eb3-a56b8176aaca" name="Confirm Purchase Order" targetRef="node_e77f953d-95bc-4e7c-b8a4-3d74855f8232" sourceRef="node_dfcf1feb-cf27-461b-915c-4f8b20336991">
+    <ns0:standardLoopCharacteristics testBefore="false"/>
+  </task>
+  <exclusiveGateway id="node_a30b4b44-c8cd-4b80-bed5-fd17260ccea6" name="" gatewayDirection="Converging" targetRef="node_42899c44-0743-4825-bee7-22416790709e" sourceRef="node_4cfa5de0-06b9-4d49-a960-a4daac6a4e8d,node_48ae758f-55ec-4089-8723-081d4e505eec">
+    <ns0:incoming>
+node_e4a81721-db42-4634-9190-5505e8f1cb7e</ns0:incoming>
+    <ns0:incoming>
+node_5df5c893-fb2e-49fb-9b4f-c3297820d465</ns0:incoming>
+    <ns0:outgoing>
+node_fcc8cd43-f135-4d51-8f05-24cb0dbd478f</ns0:outgoing>
+  </exclusiveGateway>
+  <exclusiveGateway id="node_c4430462-d5a5-4c30-be24-2d0b5cd1e5ee" name="" gatewayDirection="Converging" targetRef="node_69ece1d6-6ac8-450a-9cf2-e22be8303f50" sourceRef="node_d9c80b55-a333-40cf-8480-161d9b3d29ec,node_68540bd8-cc71-445d-83a2-61989efdb8c3">
+    <ns0:incoming>
+node_860711c9-0e17-4b86-ae92-abb4548357c6</ns0:incoming>
+    <ns0:incoming>
+node_80f946f4-d470-4de1-91fa-440a9f5862b5</ns0:incoming>
+    <ns0:outgoing>
+node_18354ad3-9a3f-4659-9be3-0237f996ba9f</ns0:outgoing>
+  </exclusiveGateway>
+  <exclusiveGateway id="node_48ae758f-55ec-4089-8723-081d4e505eec" name="" gatewayDirection="Diverging" sourceRef="node_081c673d-eafd-4ff6-96e3-a55e29702c4a" targetRef="node_4cfa5de0-06b9-4d49-a960-a4daac6a4e8d,node_a30b4b44-c8cd-4b80-bed5-fd17260ccea6">
+    <ns0:incoming>
+node_56f103a8-402e-4dfe-b07d-d26904e003d0</ns0:incoming>
+    <ns0:outgoing>
+node_5df5c893-fb2e-49fb-9b4f-c3297820d465</ns0:outgoing>
+    <ns0:outgoing>
+node_7d8caeb1-575f-4f52-8b75-dcde9fc28abd</ns0:outgoing>
+  </exclusiveGateway>
+  <exclusiveGateway id="node_fb74c526-43c5-491b-834a-eaf404c7eaf6" name="" gatewayDirection="Diverging" sourceRef="node_69ece1d6-6ac8-450a-9cf2-e22be8303f50" targetRef="node_d9c80b55-a333-40cf-8480-161d9b3d29ec,node_2fc5542a-89bc-413f-8051-3dcd1820d184">
+    <ns0:incoming>
+node_a45889d4-681c-4c9d-b64a-38e1006a7930</ns0:incoming>
+    <ns0:outgoing>
+node_94fde722-efad-4d76-8be0-5cabbeaa485f</ns0:outgoing>
+    <ns0:outgoing>
+node_f3ee8eff-7714-4a2c-a515-ac81791b9337</ns0:outgoing>
+  </exclusiveGateway>
+  <exclusiveGateway id="node_779c2f53-c835-4d6c-9cd7-2ab8ad9349d8" name="" gatewayDirection="Diverging" sourceRef="node_5e94bf07-2cd7-482e-9a4a-aa576f023af6" targetRef="node_68540bd8-cc71-445d-83a2-61989efdb8c3,node_2f8e874a-50b4-4be6-8154-1af32b78ad6e">
+    <ns0:incoming>
+node_64bccf11-943d-4d9c-b109-31a0cd21217e</ns0:incoming>
+    <ns0:outgoing>
+node_33048cb5-2ab2-409a-a664-503b7e14e4cf</ns0:outgoing>
+    <ns0:outgoing>
+node_9bc3de78-ed02-45ad-8104-a0fc13cd5d99</ns0:outgoing>
+  </exclusiveGateway>
+  <exclusiveGateway id="node_9148232e-e43e-412b-99b6-b2f895f7ab6e" name="" gatewayDirection="Converging" targetRef="node_5e94bf07-2cd7-482e-9a4a-aa576f023af6" sourceRef="node_2f8e874a-50b4-4be6-8154-1af32b78ad6e,node_3db4d4a2-8a88-499e-a1fc-14c60a00f3db">
+    <ns0:incoming>
+node_784c9f9e-568b-434a-94df-5cd96fdb1add</ns0:incoming>
+    <ns0:incoming>
+node_1fb7800e-eea7-4333-bbde-93f9fcdb9b09</ns0:incoming>
+    <ns0:outgoing>
+node_f92cf1f3-0bca-42a7-9cf6-67e908df47ad</ns0:outgoing>
+  </exclusiveGateway>
+</ns0:definitions>
