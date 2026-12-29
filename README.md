@@ -25,9 +25,14 @@ main.py中引入了该目录下其他.py函数的功能，进行了集成，各�
 ## 4. external_tools文件夹
 分割算法工具包
 
-## 3. 其余文件
+## 5. 其余文件
 - **PurchasingExample.xlsx**: 事件日志原始数据
 
 - **transXES.py**: 由于分割算法输入要求xes格式数据，本代码实现xlsx格式到xes格式的转换，输入PurchasingExample.xlsx，输出PurchasingExample.xes
 
 - **splitminer.py**: 分割算法挖掘流程，输入PurchasingExample.xes，输出PurchasingExample_bpmn.bpmn
+
+
+## 6.简要演示视频
+通过网盘分享的文件：11月18日(1).mp4
+链接: https://pan.baidu.com/s/12I7MOG4kRDUED2bQUjCUoQ?pwd=rxw6 提取码: rxw6
